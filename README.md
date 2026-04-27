@@ -1,15 +1,27 @@
 # arboretum
 
-An open source Next.js app for documenting plant collections, publishing QR-linked plant pages, and exploring biodiversity through maps, images, and public dashboards.
+[![CI](https://github.com/ankushnayak/arboretum/actions/workflows/ci.yml/badge.svg)](https://github.com/ankushnayak/arboretum/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-## What it does
+An open source plant collection explorer built with Next.js and Supabase.
 
-- Maps trees and plants with coordinates and tags
-- Generates QR codes and print-friendly signage pages
-- Publishes public plant pages with photos, descriptions, and directions
-- Includes admin and super-admin workflows backed by Supabase auth and row-level security
-- Tracks public visits and highlights popular plants
-- Offers optional AI-assisted metadata suggestions for plant records
+`arboretum` helps campuses, botanical gardens, schools, and community biodiversity projects publish mapped plant records, QR-linked signage, and public plant pages that people can actually use.
+
+## Why this project is useful
+
+- It gives plant collections a clean public interface instead of a spreadsheet or private admin tool
+- It combines mapping, photos, QR signage, and educational plant pages in one codebase
+- It is reusable for more than one institution, so contributors can help improve a shared foundation
+- It includes role-based admin workflows for teams that need public data with controlled editing
+
+## Features
+
+- Public plant pages with names, descriptions, tags, photos, and directions
+- Interactive map for exploring documented trees and plants
+- QR code generation and print-friendly signage pages
+- Admin and super-admin workflows backed by Supabase auth and row-level security
+- Public visit tracking and dashboard summaries
+- Optional AI-assisted metadata suggestions for plant records
 
 ## Tech stack
 
@@ -19,6 +31,13 @@ An open source Next.js app for documenting plant collections, publishing QR-link
 - Supabase for Postgres, Auth, Storage, and RLS
 - Leaflet and React Leaflet
 - OpenAI Responses API for optional admin-side suggestions
+
+## Who it is for
+
+- Campuses building a digital flora trail
+- Arboretums and botanical gardens publishing visitor-friendly signage
+- Environmental clubs and citizen science groups documenting local plants
+- Developers who want to contribute to open source software for biodiversity and education
 
 ## Quick start
 
@@ -39,6 +58,13 @@ npm run dev
 ```
 
 7. Open `http://localhost:3000`.
+
+## Core workflow
+
+1. Add plant records with names, descriptions, images, coordinates, and tags.
+2. Generate QR-linked signage for physical display.
+3. Let visitors scan or browse plants through the map and public pages.
+4. Track engagement and iterate on the collection over time.
 
 ## Environment variables
 
@@ -66,6 +92,14 @@ set role = 'super_admin'
 where id = 'USER_UUID_HERE';
 ```
 
+## Project roadmap
+
+- Better install and demo documentation
+- Seed data and sample screenshots for first-time contributors
+- Stronger test coverage for shared workflows
+- Easier theming for different institutions and gardens
+- More import and export tools for collection data
+
 ## Scripts
 
 - `npm run dev` starts the local dev server
@@ -75,7 +109,17 @@ where id = 'USER_UUID_HERE';
 
 ## Contributing
 
-Community contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), use the issue templates for bugs and ideas, and open a pull request when you are ready.
+Community contributions are welcome, especially if you care about open source tools for education, biodiversity, or public-interest software.
+
+Good first contributions:
+
+- Improve onboarding and docs
+- Add screenshots or demo content
+- Improve accessibility and mobile UX
+- Add focused tests around shared flows
+- Help generalize institution-specific assumptions even further
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), use the issue templates for bugs and ideas, and open a pull request when you are ready.
 
 ## Security
 

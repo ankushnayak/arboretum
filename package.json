@@ -1,8 +1,26 @@
 {
   "name": "arboretum",
   "version": "1.0.0",
+  "description": "Open source plant collection explorer with maps, QR signage, and Supabase-backed admin tools.",
   "private": false,
   "license": "MIT",
+  "homepage": "https://github.com/ankushnayak/arboretum",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ankushnayak/arboretum.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ankushnayak/arboretum/issues"
+  },
+  "keywords": [
+    "arboretum",
+    "plants",
+    "biodiversity",
+    "nextjs",
+    "supabase",
+    "qr-code",
+    "education"
+  ],
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build --webpack",
